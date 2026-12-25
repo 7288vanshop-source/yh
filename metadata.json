@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT VELOCITY",
+  "description": "High-speed 3D arcade racing game with nitro boosts, drifting, barrel rolls, 10 original supercars, 5 distinct tracks, competitive AI, career progression, and a 3D upgrade garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
